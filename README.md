@@ -1,1 +1,4 @@
 # Nico-
+El uso de Objetos Inteligentes en Photoshop facilitaría considerablemente la actualización de la identidad visual de los vasos, ya que permitiría modificar el logotipo y adaptar el color de la marca sin tener que reconstruir el mockup desde cero.
+En este caso, al tener el logotipo aplicado sobre los vasos transparentes, podría reemplazarlo o actualizar sus colores directamente desde el Objeto Inteligente, conservando su tamaño, posición, perspectiva, curvatura y adaptación a la superficie del vaso.
+De esta manera, si en el futuro la marca cambia su color corporativo o renueva su identidad visual, bastaría con editar el contenido del Objeto Inteligente para que los cambios se reflejen automáticamente en el mockup, manteniendo los efectos de iluminación, transparencias y sombras originales.
